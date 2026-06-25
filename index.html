@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BELLEZA Y CUIDADO PERSONAL CON GICE | Belleza y Cuidado con Gice</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fff8f6;
+            font-family: 'Montserrat', sans-serif;
+            color: #4a4a4a;
+        }
+
+        /* 60% color principal */
+        header {
+            background: #f7dfe7;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-family: 'Playfair Display', serif;
+            color: #9a5c70;
+        }
+
+        nav a {
+            text-decoration: none;
+            margin-left: 25px;
+            color: #6a5660;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #d27c97;
+        }
+
+        /* PORTADA */
+        .inicio {
+            height: 650px;
+            background: linear-gradient(rgba(255, 248, 246, 0.70), rgba(255, 248, 246, 0.70));
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .inicio h2 {
+            font-size: 60px;
+            font-family: 'Playfair Display', serif;
+            color: #8c4d67;
+        }
+
+        .inicio p {
+            margin-top: 25px;
+            font-size: 20px;
+            line-height: 1.8;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 35px;
+            padding: 15px 35px;
+            background: #d27c97;
+            color: white;
+            text-decoration: none;
+            border-radius: 40px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        .boton:hover {
+            background: #b5627c;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .titulo {
+            text-align: center;
+            font-size: 40px;
+            font-family: 'Playfair Display', serif;
+            color: #8c4d67;
+            margin-bottom: 40px;
+        }
+
+        /* SERVICIOS */
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .tarjeta {
+            width: 320px;
+            background: white;
+            padding: 20px;
+            border-radius: 25px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 18px;
+        }
+
+        .tarjeta h3 {
+            margin-top: 20px;
+            color: #9a5c70;
+        }
+
+        .tarjeta p {
+            margin-top: 15px;
+            line-height: 1.8;
+        }
+
+        /* 30% color secundario */
+        .nosotros {
+            background: #fdecef;
+            text-align: center;
+        }
+
+        .nosotros p {
+            max-width: 900px;
+            margin: auto;
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        /* BENEFICIOS */
+        .lista {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .bloque {
+            background: white;
+            padding: 25px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+
+        /* 10% color acento */
+        .contacto {
+            background: #d27c97;
+            color: white;
+            text-align: center;
+        }
+
+        .contacto h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .contacto p {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #3f3740;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width:700px){
+            header {
+                flex-direction: column;
+            }
+            nav {
+                margin-top: 15px;
+            }
+            .inicio h2 {
+                font-size: 38px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Belleza y cuidado personal</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="inicio" id="inicio">
+        <div>
+            <h2>Descubre una nueva forma de cuidar tu belleza</h2>
+            <p>
+                En Belleza y cuidado personal con Gice ofrecemos servicios especializados
+                y productos diseñados para resaltar el bienestar, la imagen y el cuidado personal.
+                Nuestro objetivo es brindar una experiencia elegante, moderna y confiable para cada cliente.
+            </p>
+            <!-- Nota: Espacios reemplazados por %20 para compatibilidad web -->
+        </div>
+    </section>
+
+    <section id="servicios">
+        <h2 class="titulo">Nuestros Servicios</h2>
+        <div class="contenedor">
+            <div class="tarjeta">
+                <img src="limpieza.jpeg" alt="Limpieza facial">
+                <h3>Limpieza facial</h3>
+                <p>Tratamientos enfocados en limpieza, hidratación y cuidado del rostro.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="logo.jpeg" alt="Maquillaje profesional">
+                <h3>Maquillaje profesional</h3>
+                <p>Servicios para eventos y asesoría en imagen personal.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="asesoria.jpeg" alt="Asesoría de belleza">
+                <h3>Asesoría de belleza</h3>
+                <p>Recomendaciones sobre productos y rutinas de cuidado.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="productos">
+        <h2 class="titulo">Venta de Productos</h2>
+        <div class="contenedor">
+            <div class="tarjeta">
+                <img src="skincare.png" alt="Skincare">
+                <h3>Skincare</h3>
+                <p>Productos enfocados en limpieza, hidratación y protección diaria.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="productos.jpeg" alt="Cosméticos">
+                <h3>Cosméticos</h3>
+                <p>Opciones modernas para complementar tu estilo personal.</p>
+            </div>
+            <div class="tarjeta">
+                <img src="antesdepues.jpeg" alt="Cuidado personal">
+                <h3>Cuidado personal</h3>
+                <p>Artículos seleccionados para el bienestar y rutina diaria.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="nosotros" id="nosotros">
+        <h2 class="titulo">Sobre Nosotros</h2>
+        <p>
+            Somos una empresa enfocada en ofrecer servicios y productos de belleza con una experiencia visual,
+            moderna y cercana. Buscamos que cada visitante encuentre inspiración, información y opciones para el cuidado personal.
+        </p>
+    </section>
+
+    <section>
+        <h2 class="titulo">¿Por qué elegirnos?</h2>
+        <div class="lista">
+            <div class="bloque">✨ Atención personalizada</div>
+            <div class="bloque">🩷 Productos seleccionados</div>
+            <div class="bloque">💄 Experiencia profesional</div>
+        </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+        <h2>Contáctanos</h2>
+        <p>📍 Dirección San Miguel de Allende Gto</p> 
+        <p>📞 Teléfono #419 101 7753</p>
+        <p>🕒 Horarios de atención Disponible 24/7</p>
+    </section>
+
+    <footer>
+        ©️ 2026 Belleza y Cuidado personal con Gice | Belleza, cuidado y estilo
+    </footer>
+
+</body>
+</html>
